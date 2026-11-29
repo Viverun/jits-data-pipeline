@@ -13,7 +13,7 @@ tags:
 language:
   - en
 size_categories:
-  - 1K<n<10K
+  - 10K<n<100K
 configs:
   - config_name: default
     data_files:
@@ -130,7 +130,7 @@ legal-ai pipeline && legal-ai audit --type quality
 - Each dataset version corresponds deterministically to a specific
   pipeline commit
 
-> **Note on Dataset Size:** Earlier snapshots in this repository may show lower counts. The current deterministic corpus build contains **3008** processed judgments, while the current release export contains **2215** rows after UNKNOWN-court and unknown-year exclusion.
+> **Note on Dataset Size:** Earlier snapshots in this repository may show lower counts. The current deterministic corpus build contains **14678** processed judgments, while the current release export contains **14037** rows after UNKNOWN-court and unknown-year exclusion.
 
 Core quality metrics are computed using audit logic in:
 `legal_ai_toolkit/analytics/audit.py::DataAuditor.audit_quality()`
@@ -210,7 +210,21 @@ The complete data processing pipeline, schemas, and audit tools are available at
 
 ## Citation
 
-If you use this dataset, please cite:
+If you use this dataset, please cite the paper:
+
+```bibtex
+@misc{khan2026jitspaper,
+  author    = {Khan, Jamil},
+  title     = {{JITS} Legal: A Deterministic, Rule-Based Dataset of {I}ndian Court Judgments
+               with Statute, Citation, and {IPC}$\rightarrow${BNS} Transition Annotations},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24660672},
+  url       = {https://doi.org/10.5281/zenodo.24660672}
+}
+```
+
+and, for the data itself:
 
 ```bibtex
 @misc{khan2026jits,
