@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or pipeline, please cite it as below."
+type: dataset
+title: "JITS Legal Dataset"
+abstract: >-
+  A deterministic, rule-based dataset of Indian court judgments with court and
+  date metadata, statutory section references across 19 acts, reporter and
+  case-name citations, rule-based domain labels, and IPC to BNS transition
+  mappings with a temporal guardrail.
+authors:
+  - family-names: Khan
+    given-names: Jamil
+    email: khanjamilahmed202@gmail.com
+    orcid: "https://orcid.org/0009-0007-1762-0416"
+version: "1.14"
+date-released: 2026-09-04
+doi: 10.57967/hf/9847
+license: Apache-2.0
+url: "https://huggingface.co/datasets/Viverun/jits-legal-dataset"
+repository-code: "https://github.com/Viverun/jits-data-pipeline"
+keywords:
+  - legal NLP
+  - Indian law
+  - dataset
+  - citation extraction
+  - Bharatiya Nyaya Sanhita

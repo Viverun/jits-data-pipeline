@@ -160,21 +160,24 @@ python3 scripts/normalize_dataset.py
 If you use this dataset or pipeline, please cite:
 
 ```bibtex
-@dataset{jits_legal_dataset_2026,
-  author = {Viverun},
-  title = {JITS Legal Dataset},
-  year = {2026},
+@misc{khan2026jits,
+  author    = {Khan, Jamil},
+  title     = {{JITS} Legal Dataset},
+  year      = {2026},
+  version   = {1.14},
   publisher = {Hugging Face},
-  version = {1.8},
-  url = {https://huggingface.co/datasets/Viverun/jits-legal-dataset}
+  doi       = {10.57967/hf/9847},
+  url       = {https://huggingface.co/datasets/Viverun/jits-legal-dataset}
 }
 ```
 
 Or:
 
 ```text
-Viverun (2026). JITS Legal Dataset (v1.8). Hugging Face.
+Khan, J. (2026). JITS Legal Dataset (v1.14). Hugging Face. https://doi.org/10.57967/hf/9847
 ```
+
+GitHub's "Cite this repository" button (from `CITATION.cff`) gives the same reference in APA and BibTeX.
 
 ## License
 

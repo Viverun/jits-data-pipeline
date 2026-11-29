@@ -212,8 +212,20 @@ The complete data processing pipeline, schemas, and audit tools are available at
 
 If you use this dataset, please cite:
 
+```bibtex
+@misc{khan2026jits,
+  author    = {Khan, Jamil},
+  title     = {{JITS} Legal Dataset},
+  year      = {2026},
+  version   = {1.14},
+  publisher = {Hugging Face},
+  doi       = {10.57967/hf/9847},
+  url       = {https://huggingface.co/datasets/Viverun/jits-legal-dataset}
+}
 ```
-Viverun (2026). JITS Legal Dataset (v1.8). Hugging Face.
+
+```text
+Khan, J. (2026). JITS Legal Dataset (v1.14). Hugging Face. https://doi.org/10.57967/hf/9847
 ```
 
 ---
