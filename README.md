@@ -157,7 +157,21 @@ python3 scripts/normalize_dataset.py
 
 ## Citation
 
-If you use this dataset or pipeline, please cite:
+If you use this dataset or pipeline, please cite the paper:
+
+```bibtex
+@misc{khan2026jitspaper,
+  author    = {Khan, Jamil},
+  title     = {{JITS} Legal: A Deterministic, Rule-Based Dataset of {I}ndian Court Judgments
+               with Statute, Citation, and {IPC}$\rightarrow${BNS} Transition Annotations},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24660672},
+  url       = {https://doi.org/10.5281/zenodo.24660672}
+}
+```
+
+and, for the data itself:
 
 ```bibtex
 @misc{khan2026jits,
@@ -177,7 +191,7 @@ Or:
 Khan, J. (2026). JITS Legal Dataset (v1.14). Hugging Face. https://doi.org/10.57967/hf/9847
 ```
 
-GitHub's "Cite this repository" button (from `CITATION.cff`) gives the same reference in APA and BibTeX.
+GitHub's "Cite this repository" button (from `CITATION.cff`) gives the paper reference in APA and BibTeX.
 
 ## License
 

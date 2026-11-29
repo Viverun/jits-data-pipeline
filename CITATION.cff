@@ -24,3 +24,16 @@ keywords:
   - dataset
   - citation extraction
   - Bharatiya Nyaya Sanhita
+preferred-citation:
+  type: report
+  title: "JITS Legal: A Deterministic, Rule-Based Dataset of Indian Court Judgments with Statute, Citation, and IPC→BNS Transition Annotations"
+  authors:
+    - family-names: Khan
+      given-names: Jamil
+      orcid: "https://orcid.org/0009-0007-1762-0416"
+  year: 2026
+  month: 11
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24660672
+  url: "https://doi.org/10.5281/zenodo.24660672"
